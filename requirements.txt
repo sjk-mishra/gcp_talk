@@ -1,0 +1,8 @@
+google-adk==1.29.0
+google-cloud-compute==1.41.0
+google-cloud-storage==3.8.0
+google-cloud-resource-manager==1.16.0
+google-cloud-billing==1.18.0
+google-cloud-bigquery==3.40.0
+google-auth==2.48.0
+pydantic==2.12.5
